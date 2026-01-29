@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 运行时日志与输出
+log/
+output/
+output_directory/
+evaluator/output/
+ray_tmp/
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# 虚拟环境
+.env
+.venv
+venv/
+ENV/
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
